@@ -2,11 +2,36 @@
 layout: archive
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
+<style>
+  #main > .archive {
+    box-sizing: border-box;
+    float: none;
+    width: 100%;
+    max-width: 64rem;
+    margin-inline: auto;
+    padding-inline: 0;
+  }
+  .teaching-courses dt { font-weight: 700; }
+  .teaching-courses dd { margin: .2rem 0 1rem; }
+</style>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2>Courses at the University of Georgia</h2>
+<dl class="teaching-courses">
+  <dt>ESCI 6990E · Research Seminar in Science Education</dt>
+  <dd>Fall 2024, Fall 2025, Fall 2026</dd>
+  <dt>ESCI 9670 · Big Data and Machine Learning in Education</dt>
+  <dd>Fall 2025, Fall 2026</dd>
+  <dt>ERSH 8150 · Educational Data Mining</dt>
+  <dd>Spring 2025, Spring 2026</dd>
+  <dt>ESCI 8990 · Research Seminar</dt>
+  <dd>Spring 2024</dd>
+</dl>
+
+<h2>Course Development</h2>
+<dl class="teaching-courses">
+  <dt>ESCI 4260/6260 · Artificial Intelligence for Mathematics, Science, and Social Studies Education</dt>
+  <dd>Undergraduate and master’s levels · Planned for Spring 2027</dd>
+</dl>
