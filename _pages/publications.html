@@ -5,13 +5,66 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-<p>See also <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
-{% endif %}
+<style>
+  .research-area-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    gap: .85rem;
+    margin: 1.25rem 0 2rem;
+  }
+  .research-area-nav a {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid currentColor;
+    border-radius: .55rem;
+    color: inherit;
+    text-decoration: none;
+  }
+  .research-area-nav a:hover, .research-area-nav a:focus-visible {
+    text-decoration: underline;
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+  .research-area-art {
+    display: grid;
+    place-items: center;
+    min-height: 5.5rem;
+    font-size: 2rem;
+  }
+  .research-area-art.assessment { color: #124b45; background: #dcefeb; }
+  .research-area-art.analytics { color: #254b72; background: #e0edfa; }
+  .research-area-art.instruction { color: #653949; background: #f4e5eb; }
+  .research-area-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .6rem;
+    padding: .75rem;
+    font-size: .85em;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .publication-area-heading { scroll-margin-top: 4rem; }
+</style>
 
-<p>My research examines how students reason during scientific investigation and argumentation, how multimodal data can make their reasoning visible, and how AI can use that evidence to support learning and instruction.</p>
+<nav class="research-area-nav" aria-label="Publications by research area">
+  <a href="#stem-assessment">
+    <span class="research-area-art assessment" aria-hidden="true"><i class="fas fa-clipboard-list"></i></span>
+    <span class="research-area-label">Multimodal and Interactive STEM Assessment<span aria-hidden="true">↘</span></span>
+  </a>
+  <a href="#learner-modeling">
+    <span class="research-area-art analytics" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
+    <span class="research-area-label">Multimodal Learning Analytics and Learner Modeling<span aria-hidden="true">↘</span></span>
+  </a>
+  <a href="#ai-supported-learning">
+    <span class="research-area-art instruction" aria-hidden="true"><i class="fas fa-comments"></i></span>
+    <span class="research-area-label">AI-Supported Learning and Instruction<span aria-hidden="true">↘</span></span>
+  </a>
+</nav>
 
-<h2>Multimodal and Interactive STEM Assessment</h2>
+<h2 class="publication-area-heading" id="stem-assessment" tabindex="-1">Multimodal and Interactive STEM Assessment</h2>
 <p>Two frameworks guide this work. The first examines how task design can elicit evidence of scientific reasoning. The second examines when to require, scaffold, or restrict generative AI in STEM assessment.</p>
 <h3>Core Frameworks</h3>
 <ul>
@@ -26,7 +79,7 @@ author_profile: true
   <li>Chen, F., Cui, Y., Lutsyk-King, A., <strong>Gao, Y.</strong>, Liu, X., Cutumisu, M., &amp; Leighton, J. P. (2024). <a href="https://doi.org/10.1007/s10639-023-12177-7">Validating a novel digital performance-based assessment of data literacy: Psychometric and eye-tracking analyses</a>. <em>Education and Information Technologies</em>, 29(8), 9417–9444.</li>
 </ul>
 
-<h2>Multimodal Learning Analytics and Learner Modeling</h2>
+<h2 class="publication-area-heading" id="learner-modeling" tabindex="-1">Multimodal Learning Analytics and Learner Modeling</h2>
 <ul>
   <li><strong>Gao, Y.</strong>, Lee, H., Chen, F., Lu, C., Zhang, T., Wang, L., &amp; Zhu, Z. (2026). <a href="https://doi.org/10.1002/tea.70082">Tracing students’ experimentation strategies through simulation-based scientific investigation</a>. <em>Journal of Research in Science Teaching</em>.</li>
   <li>Liu, X., Bulut, O., Cui, Y., &amp; <strong>Gao, Y.</strong> (2025). <a href="https://doi.org/10.1111/jcal.13089">Uncovering adults’ problem-solving patterns from process data with hidden Markov model and network analysis</a>. <em>Journal of Computer Assisted Learning</em>, 41(1), e1308.</li>
@@ -41,7 +94,7 @@ author_profile: true
   <li><strong>Gao, Y.</strong>, Chen, F., Xin, T., Zhan, P., &amp; Jiang, Y. (2017). <a href="https://doi.org/10.3724/SP.J.1042.2017.01623">Applying psychometric models in learning progressions studies: Theory, method, and breakthrough</a>. <em>Advances in Psychological Science</em>, 25(9), 1623–1630 (in Chinese).</li>
 </ul>
 
-<h2>AI-Supported Learning and Instruction</h2>
+<h2 class="publication-area-heading" id="ai-supported-learning" tabindex="-1">AI-Supported Learning and Instruction</h2>
 <ul>
   <li>Kleiman, J., <strong>Gao, Y.</strong>, Xia, X., Wang, Z., Zhu, Z., Park, J., &amp; Zhai, X. (2026). <a href="https://doi.org/10.1007/978-3-032-29760-0_33">ArguAgent: AI-supported real-time grouping for productive argumentation in STEM classrooms</a>. <em>International Conference on Artificial Intelligence in Education</em>, pp. 298–305.</li>
   <li><strong>Gao, Y.</strong>, &amp; Zhang, T. (2026). <a href="https://doi.org/10.1007/978-3-032-06565-0_4">Advancing STEM education through adaptive learning technologies</a>. <em>Artificial Intelligence for STEM Education Research: Advanced Methods and Applications</em>, pp. 61–85.</li>
