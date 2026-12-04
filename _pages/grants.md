@@ -7,19 +7,19 @@ author_profile: true
 
 ## Funded Projects
 
-**PI** — AdaptivePhys: Developing AI-facilitated Adaptive Analogies for Physics Learning  
-Learning Technologies Grant, UGA | $25,000
+**Agentic Knowledge Graph Aligning for Conversational Diagnosis of Student Knowledge Blind Spots**  
+Co-PI · University of Georgia, Franklin College Multidisciplinary Seed Grant (RIP Program) · 2026–2027 · $9,292
 
-**Co-I** — GenAI Empowered National Initiative for Upholding STEM+C Education  
-Institute of Education Sciences (IES) | $10,000,000
+**TALENT: Teacher-Involved Adaptive Learning with Explainable Generative AI**  
+Co-PI · National Science Foundation · 2025–2028 · Award [2507128](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507128) · $841,392
 
-**Co-PI** — TALENT: Teacher-Involved Adaptive Learning with Explainable Generative AI  
-National Science Foundation (NSF) | $841,392
+**GENIUS: GenAI Empowered National Initiative for Upholding STEM+C Education**  
+Co-Investigator · Institute of Education Sciences · 2024–2029 · Award R305C240010 · $10,000,000
 
-## Pending Projects
+**AdaptivePhys: Developing AI-facilitated Adaptive Analogies for Physics Learning**  
+PI · University of Georgia Learning Technologies Grant · 2024–2025 · $25,000
 
-**PI** — Collaborative Research: Transforming Assessment and Learning in Physics Education Through Human-AI Collaboration (TALENT-AI)  
-National Science Foundation (NSF) | $399,942
+## Funded Fellowship
 
-**Co-PI** — Advancing Validity Theory for Multimodal Computer-Based Assessment: An Evidence Alignment Framework for Higher-Order Problem-Solving Competence  
-The Spencer Foundation (Pre Proposal)
+**Robert F. Tinker Fellowship**  
+Fellow · The Concord Consortium · 2026 · $5,000
