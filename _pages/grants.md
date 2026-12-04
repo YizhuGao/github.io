@@ -1,9 +1,20 @@
 ---
-layout: single
+layout: archive
 title: "Grants & Funding"
 permalink: /grants/
-author_profile: true
+author_profile: false
 ---
+
+<style>
+  #main > .archive {
+    box-sizing: border-box;
+    float: none;
+    width: 100%;
+    max-width: 64rem;
+    margin-inline: auto;
+    padding-inline: 0;
+  }
+</style>
 
 ## Funded Projects
 
