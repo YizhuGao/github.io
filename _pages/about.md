@@ -11,34 +11,7 @@ I am an Assistant Professor (Tenure-Track) of [Science Education](https://coe.ug
 
 [View Publications](https://yizhugao.github.io/github.io/publications/) · [View Funded Projects](https://yizhugao.github.io/github.io/grants/)
 
-<details id="cv" class="homepage-cv" markdown="1">
-<summary style="cursor: pointer; font-weight: 700; margin: 1rem 0;">View CV</summary>
-
-### Academic Appointment
-
-**Assistant Professor**, Department of Mathematics, Science, and Social Studies Education, Mary Frances Early College of Education, University of Georgia (2024–present)  
-Member of the Graduate Faculty since 2024
-
-### Education
-
-- **Ph.D. in Measurement, Evaluation, and Data Science**, University of Alberta (2023)
-- **M.Ed. in Educational Measurement and Evaluation**, Beijing Normal University (2018)
-- **B.S. in Applied Psychology**, Shandong Second Medical University (2014)
-
-### Previous Professional Experience
-
-- **Senior Data Analyst**, Children and Family Services, Government of Alberta (2022–2023)
-- **Research Assistant**, Centre for Research in Applied Measurement and Evaluation, University of Alberta (2018–2022)
-
-### Selected Honors and Professional Service
-
-- **Robert F. Tinker Fellow**, The Concord Consortium (2026)
-- **Emerging Scholar Award finalist**, AERA Classroom Assessment SIG (2026)
-- **Editorial Board member**, *Journal of Research in Science Teaching* (since 2025)
-
-[Publications]({{ '/publications/' | relative_url }}) · [Grants]({{ '/grants/' | relative_url }}) · [Teaching]({{ '/teaching/' | relative_url }})
-
-</details>
+<p id="cv"><a class="btn btn--primary" href="{{ '/files/Yizhu-Gao-CV.pdf' | relative_url }}">View CV (PDF)</a></p>
 
 ## Prospective PhD Students
 
