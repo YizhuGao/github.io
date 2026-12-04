@@ -14,7 +14,9 @@ Member of the Graduate Faculty since 2024
 
 ## Education
 
-**Ph.D. in Measurement, Evaluation, and Data Science**, University of Alberta (2023)
+- **Ph.D. in Measurement, Evaluation, and Data Science**, University of Alberta (2023)
+- **M.Ed. in Educational Measurement and Evaluation**, Beijing Normal University (2018)
+- **B.S. in Applied Psychology**, Shandong Second Medical University (2014)
 
 ## Previous Professional Experience
 
