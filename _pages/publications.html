@@ -6,64 +6,62 @@ author_profile: true
 ---
 
 <style>
-  .research-area-nav {
+  .publication-cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
-    gap: .85rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 1rem;
     margin: 1.25rem 0 2rem;
   }
-  .research-area-nav a {
+  .publication-card {
     display: flex;
     flex-direction: column;
-    min-width: 0;
+    gap: .75rem;
     overflow: hidden;
     border: 1px solid currentColor;
     border-radius: .55rem;
     color: inherit;
     text-decoration: none;
   }
-  .research-area-nav a:hover, .research-area-nav a:focus-visible {
-    text-decoration: underline;
+  .publication-card:hover, .publication-card:focus-visible,
+  .publication-card[aria-expanded="true"] {
     outline: 2px solid currentColor;
     outline-offset: 2px;
   }
-  .research-area-art {
-    display: grid;
-    place-items: center;
-    min-height: 5.5rem;
-    font-size: 2rem;
+  .publication-card img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    padding: .45rem;
+    background: #f5f6f8;
   }
-  .research-area-art.assessment { color: #124b45; background: #dcefeb; }
-  .research-area-art.analytics { color: #254b72; background: #e0edfa; }
-  .research-area-art.instruction { color: #653949; background: #f4e5eb; }
-  .research-area-label {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: .6rem;
-    padding: .75rem;
-    font-size: .85em;
-    font-weight: 600;
+  .publication-card-title {
+    display: block;
+    padding: 0 .8rem .85rem;
+    font-weight: 700;
     line-height: 1.35;
   }
   .publication-area-heading { scroll-margin-top: 4rem; }
+  .publication-panel[hidden] { display: none; }
 </style>
 
-<nav class="research-area-nav" aria-label="Publications by research area">
-  <a href="#stem-assessment">
-    <span class="research-area-art assessment" aria-hidden="true"><i class="fas fa-clipboard-list"></i></span>
-    <span class="research-area-label">Multimodal and Interactive STEM Assessment<span aria-hidden="true">↘</span></span>
+<nav class="publication-cards" aria-label="Publications by research area">
+  <a class="publication-card" href="#stem-assessment">
+    <img src="{{ '/images/genai_assessment_framework.png' | relative_url }}" alt="" title="Decision framework for requiring, scaffolding, or restricting generative AI" decoding="async">
+    <span class="publication-card-title">Multimodal and Interactive STEM Assessment</span>
   </a>
-  <a href="#learner-modeling">
-    <span class="research-area-art analytics" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
-    <span class="research-area-label">Multimodal Learning Analytics and Learner Modeling<span aria-hidden="true">↘</span></span>
+  <a class="publication-card" href="#learner-modeling">
+    <img src="{{ '/images/wildfire_explorer.png' | relative_url }}" alt="" title="Wildfire Explorer simulation workspace" decoding="async">
+    <span class="publication-card-title">Multimodal Learning Analytics and Learner Modeling</span>
   </a>
-  <a href="#ai-supported-learning">
-    <span class="research-area-art instruction" aria-hidden="true"><i class="fas fa-comments"></i></span>
-    <span class="research-area-label">AI-Supported Learning and Instruction<span aria-hidden="true">↘</span></span>
+  <a class="publication-card" href="#ai-supported-learning">
+    <img src="{{ '/images/arguagent_feedback.jpg' | relative_url }}" alt="" title="ArguAgent feedback during a fraction task" decoding="async">
+    <span class="publication-card-title">AI-Supported Learning and Instruction</span>
   </a>
 </nav>
 
+<section class="publication-panel" id="publications-stem-assessment" aria-labelledby="stem-assessment">
 <h2 class="publication-area-heading" id="stem-assessment" tabindex="-1">Multimodal and Interactive STEM Assessment</h2>
 <p>Two frameworks guide this work. The first examines how task design can elicit evidence of scientific reasoning. The second examines when to require, scaffold, or restrict generative AI in STEM assessment.</p>
 <h3>Core Frameworks</h3>
@@ -78,7 +76,9 @@ author_profile: true
   <li>Zhang, Y., Cheng, N., <strong>Gao, Y.</strong>, Li, H., Shi, L., Young, N., … &amp; Zhai, X. (2026). <a href="https://doi.org/10.1007/978-3-032-29760-0_30">A framework for human-AI Q-matrix refinement: A NeuralCDM evaluation</a>. <em>International Conference on Artificial Intelligence in Education</em>, pp. 271–278.</li>
   <li>Chen, F., Cui, Y., Lutsyk-King, A., <strong>Gao, Y.</strong>, Liu, X., Cutumisu, M., &amp; Leighton, J. P. (2024). <a href="https://doi.org/10.1007/s10639-023-12177-7">Validating a novel digital performance-based assessment of data literacy: Psychometric and eye-tracking analyses</a>. <em>Education and Information Technologies</em>, 29(8), 9417–9444.</li>
 </ul>
+</section>
 
+<section class="publication-panel" id="publications-learner-modeling" aria-labelledby="learner-modeling">
 <h2 class="publication-area-heading" id="learner-modeling" tabindex="-1">Multimodal Learning Analytics and Learner Modeling</h2>
 <ul>
   <li><strong>Gao, Y.</strong>, Lee, H., Chen, F., Lu, C., Zhang, T., Wang, L., &amp; Zhu, Z. (2026). <a href="https://doi.org/10.1002/tea.70082">Tracing students’ experimentation strategies through simulation-based scientific investigation</a>. <em>Journal of Research in Science Teaching</em>.</li>
@@ -93,7 +93,9 @@ author_profile: true
   <li><strong>Gao, Y.</strong>, Zhai, X., Andersson, B., Zeng, P., &amp; Xin, T. (2020). <a href="https://doi.org/10.1007/s11165-018-9736-5">Developing a learning progression of buoyancy to model conceptual change: A latent class and rule space model analysis</a>. <em>Research in Science Education</em>, 50(4), 1369–1388.</li>
   <li><strong>Gao, Y.</strong>, Chen, F., Xin, T., Zhan, P., &amp; Jiang, Y. (2017). <a href="https://doi.org/10.3724/SP.J.1042.2017.01623">Applying psychometric models in learning progressions studies: Theory, method, and breakthrough</a>. <em>Advances in Psychological Science</em>, 25(9), 1623–1630 (in Chinese).</li>
 </ul>
+</section>
 
+<section class="publication-panel" id="publications-ai-supported-learning" aria-labelledby="ai-supported-learning">
 <h2 class="publication-area-heading" id="ai-supported-learning" tabindex="-1">AI-Supported Learning and Instruction</h2>
 <ul>
   <li>Kleiman, J., <strong>Gao, Y.</strong>, Xia, X., Wang, Z., Zhu, Z., Park, J., &amp; Zhai, X. (2026). <a href="https://doi.org/10.1007/978-3-032-29760-0_33">ArguAgent: AI-supported real-time grouping for productive argumentation in STEM classrooms</a>. <em>International Conference on Artificial Intelligence in Education</em>, pp. 298–305.</li>
@@ -101,3 +103,34 @@ author_profile: true
   <li>Mikeska, J. N., King, N. S., &amp; <strong>Gao, Y.</strong> (2026). <a href="https://doi.org/10.1007/978-3-032-16871-9_7">Capitalizing on artificial intelligence to create critical entry points that support science teacher learning and the work of science teaching</a>. <em>Advancing AI in Science Education: Envisioning Responsible and Ethical Practice</em>, pp. 163–189.</li>
   <li>Lee, G., Latif, E., Nyaaba, M., <strong>Gao, Y.</strong>, Guo, S., Shi, L., … &amp; Zhai, X. (2026). <a href="https://doi.org/10.1080/09500693.2026.2614365">Transforming science teacher education in the era of generative artificial intelligence: Global perspectives</a>. <em>International Journal of Science Education</em>, 48(15), 2523–2552.</li>
 </ul>
+</section>
+
+<script>
+  (() => {
+    const cards = Array.from(document.querySelectorAll('.publication-card'));
+    const panels = Array.from(document.querySelectorAll('.publication-panel'));
+
+    function showArea() {
+      cards.forEach((card, index) => {
+        const active = card.hash === window.location.hash;
+        card.setAttribute('aria-controls', panels[index].id);
+        card.setAttribute('aria-expanded', String(active));
+        panels[index].hidden = !active;
+      });
+    }
+
+    cards.forEach((card) => {
+      card.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const wasOpen = card.hash === window.location.hash;
+        history.pushState(null, '', wasOpen ? window.location.pathname + window.location.search : card.hash);
+        showArea();
+        if (!wasOpen) document.getElementById(card.hash.slice(1)).focus({ preventScroll: true });
+      });
+    });
+    window.addEventListener('hashchange', showArea);
+    window.addEventListener('popstate', showArea);
+    showArea();
+  })();
+</script>
