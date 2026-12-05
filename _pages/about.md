@@ -35,6 +35,4 @@ I am an Assistant Professor (Tenure-Track) of [Science Education](https://coe.ug
 
 ## Prospective PhD Students
 
-I am actively recruiting PhD students for **Fall 2027** in both the Science Education program and the Measurement, Data Science, and Statistics program at UGA.
-
-If you are interested in multimodal and interactive STEM assessment, modeling student reasoning from process data, or AI-supported learning and instruction, please send your CV and a brief statement of research interests to [yizhu.gao@uga.edu](mailto:yizhu.gao@uga.edu).
+I am actively recruiting PhD students for **Fall 2027** in both the Science Education program and the Measurement, Data Science, and Statistics program at UGA. If you are interested in multimodal and interactive STEM assessment, modeling student reasoning from process data, or AI-supported learning and instruction, please send your CV and a brief statement of research interests to [yizhu.gao@uga.edu](mailto:yizhu.gao@uga.edu).
