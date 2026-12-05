@@ -11,10 +11,10 @@ redirect_from:
   .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] {
     width: 100px;
     max-width: none;
-    aspect-ratio: 1;
-    object-fit: cover;
-    object-position: center 60%;
-    object-view-box: inset(44% 31% 32% 36%);
+    height: auto;
+    border-radius: .45rem;
+    padding: 0;
+    border: 0;
   }
   @media (min-width: 64em) {
     .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] { width: 236px; }
