@@ -6,6 +6,7 @@ author_profile: false
 ---
 
 <style>
+  html { scrollbar-gutter: stable; }
   #main > .archive {
     box-sizing: border-box;
     float: none;
@@ -17,7 +18,7 @@ author_profile: false
 
   .grant-timeline {
     border-inline-start: 2px solid currentColor;
-    margin: 1.3rem 0 1.7rem .4rem;
+    margin: 1.25rem 0 1.7rem .4rem;
     padding-inline-start: 1.35rem;
   }
   .grant-year {
