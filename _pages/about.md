@@ -8,16 +8,36 @@ redirect_from:
 ---
 
 <style>
+  .author__avatar:has(img[src$="yizhu-gao-profile-photo3.jpg"]) {
+    --portrait-width: 100px;
+    --portrait-ratio: 0.686;
+    position: relative;
+  }
   .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] {
-    width: 100px;
+    display: block;
+    width: var(--portrait-width);
     max-width: none;
     height: auto;
+    aspect-ratio: var(--portrait-ratio);
+    object-fit: cover;
+    object-view-box: inset(43% 23% 0 23%);
     border-radius: .45rem;
     padding: 0;
     border: 0;
   }
+  .author__avatar:has(img[src$="yizhu-gao-profile-photo3.jpg"])::after {
+    content: '';
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: var(--portrait-width);
+    aspect-ratio: var(--portrait-ratio);
+    border-radius: .45rem;
+    pointer-events: none;
+    backdrop-filter: blur(3px);
+    mask-image: linear-gradient(to right, black, transparent 24%, transparent 75%, black);
+  }
   @media (min-width: 64em) {
-    .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] { width: 236px; }
+    .author__avatar:has(img[src$="yizhu-gao-profile-photo3.jpg"]) { --portrait-width: 236px; }
   }
 </style>
 
