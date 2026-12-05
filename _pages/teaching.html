@@ -14,68 +14,18 @@ author_profile: false
     margin-inline: auto;
     padding-inline: 0;
   }
-  .teaching-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-    align-items: start;
-    gap: 1rem;
-    margin: 1.25rem 0 2rem;
-  }
-  .teaching-card {
-    overflow: hidden;
-    border: 1px solid currentColor;
-    border-radius: .55rem;
-  }
-  .teaching-card summary {
-    display: grid;
-    gap: .55rem;
-    cursor: pointer;
-    text-align: center;
-    list-style: none;
-  }
-  .teaching-card summary::-webkit-details-marker { display: none; }
-  .teaching-card summary:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
-  .teaching-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
-  .teaching-card-title { padding: 0 .8rem; font-weight: 700; line-height: 1.35; font-size: .92em; }
-  .teaching-card-code { display: block; margin-bottom: .25rem; font-size: .82em; }
-  .teaching-card-hint { padding: 0 .8rem .85rem; font-size: .78em; opacity: .8; }
-  .teaching-card .teaching-hide, .teaching-card[open] .teaching-view { display: none; }
-  .teaching-card[open] .teaching-hide { display: inline; }
-  .teaching-card p { margin: 0; padding: .85rem; border-top: 1px solid currentColor; font-size: .9em; }
+  .teaching-courses dt { font-weight: 700; }
+  .teaching-courses dd { margin: .25rem 0 1.1rem; }
 </style>
 
 <h2>Courses at the University of Georgia</h2>
-<div class="teaching-cards">
-  <details class="teaching-card">
-    <summary>
-      <img src="{{ '/images/teaching-esci6990e.jpg' | relative_url }}" alt="" decoding="async">
-      <span class="teaching-card-title"><span class="teaching-card-code">ESCI 6990E</span>Research Seminar in Science Education</span>
-      <span class="teaching-card-hint"><span class="teaching-view">View course <span aria-hidden="true">▾</span></span><span class="teaching-hide">Hide course <span aria-hidden="true">▴</span></span></span>
-    </summary>
-    <p>Students develop a science education research proposal by reviewing the literature, refining a research question, and choosing methods to address it.</p>
-  </details>
-  <details class="teaching-card">
-    <summary>
-      <img src="{{ '/images/teaching-esci9670.jpg' | relative_url }}" alt="" decoding="async">
-      <span class="teaching-card-title"><span class="teaching-card-code">ESCI 9670</span>Big Data and Machine Learning in Education</span>
-      <span class="teaching-card-hint"><span class="teaching-view">View course <span aria-hidden="true">▾</span></span><span class="teaching-hide">Hide course <span aria-hidden="true">▴</span></span></span>
-    </summary>
-    <p>This doctoral course examines how machine learning can be used to analyze educational data and investigate questions about student learning.</p>
-  </details>
-  <details class="teaching-card">
-    <summary>
-      <img src="{{ '/images/teaching-ersh8150.jpg' | relative_url }}" alt="" decoding="async">
-      <span class="teaching-card-title"><span class="teaching-card-code">ERSH 8150</span>Educational Data Mining</span>
-      <span class="teaching-card-hint"><span class="teaching-view">View course <span aria-hidden="true">▾</span></span><span class="teaching-hide">Hide course <span aria-hidden="true">▴</span></span></span>
-    </summary>
-    <p>An introduction to educational data science. Students learn Python fundamentals and apply data analysis methods in an educational research project. No prior Python experience is required.</p>
-  </details>
-  <details class="teaching-card">
-    <summary>
-      <img src="{{ '/images/teaching-esci4260-6260.jpg' | relative_url }}" alt="" decoding="async">
-      <span class="teaching-card-title"><span class="teaching-card-code">ESCI 4260/6260</span>Artificial Intelligence for Mathematics, Science, and Social Studies Education</span>
-      <span class="teaching-card-hint"><span class="teaching-view">View course <span aria-hidden="true">▾</span></span><span class="teaching-hide">Hide course <span aria-hidden="true">▴</span></span></span>
-    </summary>
-    <p>Undergraduate and master’s students explore AI literacy, responsible AI use, and ways to integrate AI into K–12 mathematics, science, and social studies instruction.</p>
-  </details>
-</div>
+<dl class="teaching-courses">
+  <dt>ESCI 6990E · Research Seminar in Science Education</dt>
+  <dd>Students develop a science education research proposal by reviewing the literature, refining a research question, and choosing methods to address it.</dd>
+  <dt>ESCI 9670 · Big Data and Machine Learning in Education</dt>
+  <dd>This doctoral course examines how machine learning can be used to analyze educational data and investigate questions about student learning.</dd>
+  <dt>ERSH 8150 · Educational Data Mining</dt>
+  <dd>An introduction to educational data science. Students learn Python fundamentals and apply data analysis methods in an educational research project. No prior Python experience is required.</dd>
+  <dt>ESCI 4260/6260 · Artificial Intelligence for Mathematics, Science, and Social Studies Education</dt>
+  <dd>Undergraduate and master’s students explore AI literacy, responsible AI use, and ways to integrate AI into K–12 mathematics, science, and social studies instruction.</dd>
+</dl>
