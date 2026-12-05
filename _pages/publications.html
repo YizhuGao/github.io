@@ -48,10 +48,20 @@ author_profile: false
   .publication-card-title {
     display: block;
     text-align: center;
-    padding: 0 .8rem .85rem;
+    padding: 0 .8rem;
     font-weight: 700;
     line-height: 1.35;
   }
+  .publication-card-hint {
+    margin-top: auto;
+    padding: 0 .8rem .85rem;
+    text-align: center;
+    font-size: .78em;
+    font-weight: 500;
+    opacity: .8;
+  }
+  .publication-card-arrow { display: inline-block; }
+  .publication-card[aria-expanded="true"] .publication-card-arrow { transform: rotate(180deg); }
   .publication-area-heading { scroll-margin-top: 4rem; }
   .publication-panel[hidden] { display: none; }
 </style>
@@ -60,14 +70,17 @@ author_profile: false
   <a class="publication-card" href="#stem-assessment">
     <img src="{{ '/images/genai_assessment_framework.png' | relative_url }}" alt="" title="Decision framework for requiring, scaffolding, or restricting generative AI" decoding="async">
     <span class="publication-card-title">Multimodal and Interactive STEM Assessment</span>
+    <span class="publication-card-hint"><span class="publication-card-action">View publications</span> <span class="publication-card-arrow" aria-hidden="true">▾</span></span>
   </a>
   <a class="publication-card" href="#learner-modeling">
     <img src="{{ '/images/wildfire_explorer.png' | relative_url }}" alt="" title="Wildfire Explorer simulation workspace" decoding="async">
     <span class="publication-card-title">Multimodal Learning Analytics and Learner Modeling</span>
+    <span class="publication-card-hint"><span class="publication-card-action">View publications</span> <span class="publication-card-arrow" aria-hidden="true">▾</span></span>
   </a>
   <a class="publication-card" href="#ai-supported-learning">
     <img src="{{ '/images/arguagent_feedback.jpg' | relative_url }}" alt="" title="ArguAgent feedback during a fraction task" decoding="async">
     <span class="publication-card-title">AI-Supported Learning and Instruction</span>
+    <span class="publication-card-hint"><span class="publication-card-action">View publications</span> <span class="publication-card-arrow" aria-hidden="true">▾</span></span>
   </a>
 </nav>
 
@@ -125,6 +138,7 @@ author_profile: false
         const active = card.hash === window.location.hash;
         card.setAttribute('aria-controls', panels[index].id);
         card.setAttribute('aria-expanded', String(active));
+        card.querySelector('.publication-card-action').textContent = active ? 'Hide publications' : 'View publications';
         panels[index].hidden = !active;
       });
     }
