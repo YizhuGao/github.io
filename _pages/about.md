@@ -9,15 +9,15 @@ redirect_from:
 
 <style>
   .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] {
-    width: 80px;
+    width: 100px;
     max-width: none;
     aspect-ratio: 1;
     object-fit: cover;
     object-position: center 60%;
-    object-view-box: inset(43% 26% 22% 27%);
+    object-view-box: inset(44% 31% 32% 36%);
   }
   @media (min-width: 64em) {
-    .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] { width: 210px; }
+    .author__avatar img[src$="yizhu-gao-profile-photo3.jpg"] { width: 236px; }
   }
 </style>
 
