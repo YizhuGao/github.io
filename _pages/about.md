@@ -31,7 +31,7 @@ redirect_from:
 
 I am an Assistant Professor (Tenure-Track) of [Science Education](https://coe.uga.edu/academics/concentrations/science-education/) in the Department of Mathematics, Science, and Social Studies Education. I am also an Affiliated Faculty member in the [Measurement, Data Science, and Statistics](https://coe.uga.edu/academics/concentrations/measurement-data-science-statistics/) program in the Department of Educational Psychology at the University of Georgia. My research advances science education by developing AI-powered assessments that scaffold students’ engagement in scientific investigation and argumentation. By analyzing multimodal process data generated during interactive tasks, I integrate psychometric modeling and machine learning to characterize students’ scientific reasoning processes. Building on these diagnostic insights, I design AI agents that deliver personalized support to students.
 
-<p id="cv"><a class="btn btn--primary" href="{{ '/files/Yizhu-Gao-CV.pdf' | relative_url }}">View CV (PDF)</a></p>
+<p id="cv"><a class="btn btn--primary" href="{{ '/files/Yizhu-Gao-CV.pdf' | relative_url }}">CV (PDF)</a></p>
 
 ## Prospective PhD Students
 
