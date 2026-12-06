@@ -442,3 +442,28 @@
     }
   }
 }
+
+/* Keep the primary navigation visible on phones. */
+@media (max-width: 600px) {
+  .greedy-nav .visible-links {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    column-gap: clamp(0.5rem, 3vw, 1.25rem);
+    width: max-content;
+
+    .masthead__menu-item--lg {
+      grid-column: 1 / -1;
+      padding-right: 0;
+    }
+
+    li a {
+      margin: 0;
+    }
+
+    #theme-toggle {
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+  }
+}
